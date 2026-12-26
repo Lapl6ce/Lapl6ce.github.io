@@ -326,15 +326,9 @@ const DRAFT: Site = {
 
   leadership: [
     {
-      title: "Founder, STEAM Club",
-      org: "JBCN International School",
-      date: "Sep 2023",
-      points: ["Founded the club and recruited 11 members; led a model plane build from blueprint and sourcing through testing."],
-    },
-    {
       title: "Cultural Captain",
       org: "JBCN International School",
-      date: "Jan 2024",
+      date: "Jun 2022 – Jun 2024",
       points: ["Elected school-wide; organized festival events and raised over ₹1 lakh for an NGO supporting cancer survivors."],
     },
     {
@@ -342,6 +336,12 @@ const DRAFT: Site = {
       org: "Delhi, India",
       date: "Jun 2023",
       points: ["Selected among 115+ students nationwide; mentored by Harvard students on a financial-literacy outreach project."],
+    },
+    {
+      title: "Founder, STEAM Club",
+      org: "JBCN International School",
+      date: "2022",
+      points: ["Founded the club and recruited 11 members; led a model plane build from blueprint and sourcing through testing."],
     },
   ],
 };
