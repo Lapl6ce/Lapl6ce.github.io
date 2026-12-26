@@ -127,7 +127,7 @@ const DRAFT: Site = {
   resume: "/assets/Ebrahim_Daginawala_Resume.pdf",
   links: {
     github: "https://github.com/Lapl6ce",
-    linkedin: "https://www.linkedin.com/in/ebrahim-daginawala-a45039305",
+    linkedin: "https://www.linkedin.com/in/ebrahimdaginawala",
     upwork: "https://www.upwork.com/freelancers/~01ddd67c430e08843d",
   },
 
@@ -150,12 +150,11 @@ const DRAFT: Site = {
     {
       title: "Web & App Developer (Freelance)",
       org: "AKD Jewelers",
-      date: "May 2026 – Present",
+      date: "May 2026 – Oct 2026",
       location: "Mumbai, India (remote)",
       points: [
         "Synced two of the business's websites so inventory and orders stay consistent across both.",
         "Built a custom Shopify app that gives non-technical staff a single dashboard to monitor the sync.",
-        "Currently building a lightweight CRM that tracks customers through the sales pipeline and triggers personalized offers.",
         "TODO(owner): impact, with numbers: products/orders synced, webhooks per day, hours saved, error rate",
       ],
     },

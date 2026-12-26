@@ -18,15 +18,15 @@ const DEMO = {
   summary:
     "Second-year Computer Science student at York University and freelance full-stack developer. " +
     "I build web applications, API integrations and automation that help businesses run more reliably.",
-  now: "Building a lightweight CRM for AKD Jewelers that tracks customers through the sales pipeline.",
+  now: "Learning Rust and looking for Summer 2027 software, data or quant internships.",
   contactNote: "Open to software development internships and freelance work. Email is the fastest way to reach me.",
   about: [
     "I'm a second-year Computer Science student at York University in Toronto, and I freelance as a " +
       "full-stack developer. I work mostly in Java, Python and TypeScript, with React, Node.js and Next.js " +
       "on the web side, and I'm currently learning Rust.",
-    "My main client right now is AKD Jewelers, a retailer in Mumbai. I built the Shopify–WordPress sync " +
+    "From May to October 2026 I freelanced for AKD Jewelers, a retailer in Mumbai. I built the Shopify–WordPress sync " +
       "that keeps inventory and orders consistent across their two sites, plus a custom Shopify dashboard so " +
-      "non-technical staff can monitor it. I'm now building them a lightweight CRM.",
+      "non-technical staff can monitor it.",
     "Before York, I completed the IB Diploma at JBCN International School in Mumbai on a full-tuition " +
       "scholarship. Outside of code I've founded a STEAM club, served as Cultural Captain, finished the " +
       "Tata Mumbai Marathon 10 km, and won a national online debate final.",
