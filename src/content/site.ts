@@ -118,8 +118,8 @@ export const featuredFirst = (ps: Project[]) => [...ps].sort((a, b) => Number(!!
 const DRAFT: Site = {
   name: "Ebrahim Daginawala",
   handle: "ebrahim",
-  role: "Computer Science Student & Freelance Full-Stack Developer",
-  headline: "Freelance full-stack developer · CS @ York",
+  role: "Computer Science Student · Full-Stack and ML Developer",
+  headline: "CS student @ York · Full-stack and ML developer",
   school: "York University",
   location: "Toronto, Canada",
   status: "Seeking a software development internship",
